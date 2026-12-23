@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Morteza Poudat – Application Consultant | Python- & Webentwicklung",
-    "description": "Application Consultant sowie Python- und Webentwickler in Düsseldorf: Softwareprojekte für Kunden, Datenintegration und -migration, Websites und Automatisierung.",
+    "title": "Morteza Poudat – Application Consultant & Data Engineer",
+    "description": "Application Consultant und Data Engineer in Düsseldorf: Softwareprojekte für Kunden, PDF- und OCR-Datenextraktion, KI-gestützte Automatisierung, Websites und Datenmodellierung.",
     "impressum": "Impressum",
     "datenschutz": "Datenschutz"
   },
@@ -18,8 +18,8 @@
     "cv": "Lebenslauf herunterladen (PDF, Englisch)"
   },
   "hero": {
-    "h1": "Morteza Poudat: Application Consultant & Python-Entwickler",
-    "sub": "Python- & Webentwicklung und Datenintegration. Ich begleite Softwareprojekte vom ersten Anforderungsworkshop bis zur ausgelieferten Webanwendung, Datenmigration oder Automatisierung – für Ingenieurunternehmen und kleine Betriebe.",
+    "h1": "Morteza Poudat: Application Consultant & Data Engineer",
+    "sub": "Beratung, Data Engineering und Webentwicklung. Ich begleite Softwareprojekte vom ersten Anforderungsworkshop bis zur ausgelieferten Webanwendung, Datenmigration oder Automatisierung – einschließlich KI-gestützter Workflows und der Digitalisierung technischer PDFs – für Ingenieurunternehmen und kleine Betriebe.",
     "cta": "Projekt anfragen",
     "work": "Meine Arbeiten"
   },
@@ -27,16 +27,20 @@
     "title": "Leistungen",
     "items": [
       {
-        "t": "Websites für kleine Unternehmen",
-        "d": "Moderne, mobilfreundliche Websites, die schnell laden, bei Google gut gefunden werden und zweisprachig (DE/EN) sind."
+        "t": "Websites & Webanwendungen",
+        "d": "Moderne, mobilfreundliche Websites und Webanwendungen auf Deutsch und Englisch, mit APIs und Datenbankanbindung."
       },
       {
-        "t": "Datenextraktion & -import",
-        "d": "Ich hole Daten aus PDFs (auch gescannt, mit OCR und Tabellenerkennung), Tabellen und Websites, bereinige sie und lade sie in strukturierte Datenbanken. Dazu entwerfe ich passende Datenmodelle."
+        "t": "PDF-, OCR- und VLM-Datenextraktion",
+        "d": "Ich digitalisiere technische PDFs und Scans mit OCR und Vision-Language-Modellen, prüfe die Ergebnisse und überführe sie in strukturiertes JSON oder Datenbanken. Dazu entwerfe ich passende Datenmodelle."
       },
       {
-        "t": "Individuelle Tools, Plugins & Automatisierung",
-        "d": "Plugins und Erweiterungen für Unternehmens-Datensoftware, interne Tools (z. B. Zeiterfassung mit Clockify-Anbindung), Python-APIs und Automatisierungen, mit Beratung von der Anforderung bis zur Einführung."
+        "t": "KI-Agenten & Workflow-Automatisierung",
+        "d": "Ich richte Multi-Agenten-Workflows, Tool-Calling sowie API- und Webhook-Automatisierungen ein und begleite die Umsetzung von der Anforderung bis zur Einführung."
+      },
+      {
+        "t": "Datenmodellierung, Migration & Beratung",
+        "d": "Ich entwerfe Datenmodelle, migriere und bereinige Datensätze und unterstütze Kundenprojekte mit Anforderungsworkshops, Spezifikationen und Koordination."
       }
     ]
   },
@@ -48,9 +52,21 @@
     "details": "Details",
     "back": "Zurück zu den Projekten",
     "items": {
-      "nilughorbani": {
-        "t": "Nilu Ghorbani – Portfolio einer Künstlerin",
-        "d": "Portfolio-Website für Nilu Ghorbani, Künstlerin in Düsseldorf mit Hintergrund in Architektur. Sie zeigt ihre Malerei, Mixed-Media-Arbeiten und Atelierprojekte, auf Englisch und Deutsch. Von mir umgesetzt."
+      "agent-hub": {
+        "t": "Agent Hub & Multi-Agenten-Workflows",
+        "d": "Ein lokaler Agent-Hub für Token-Optimierung, RSI-Methodik, Tool-Calling-Workflows und strukturierte Multi-Agenten-Orchestrierung.",
+        "long": [
+          "Der Hub koordiniert KI-Coding-Agenten mit gemeinsamen Regeln, einem Wissenshub und automatisierten Qualitätsprüfungen.",
+          "Im Mittelpunkt stehen Token-Optimierung, RSI-Workflows (Recursive Self-Improvement) und strukturierte Multi-Agenten-Orchestrierung mit Tool-Calling."
+        ]
+      },
+      "pdf-digitisation": {
+        "t": "PDF-, OCR- und VLM-Digitalisierungspipelines",
+        "d": "Automatisierte Extraktion aus komplexen und gescannten technischen PDFs mit PyMuPDF, OpenCV, PaddleOCR, Tesseract und vLLM in geprüftes, strukturiertes JSON und Datenbanken.",
+        "long": [
+          "Die Pipelines überführen technische PDFs, Tabellen und Datenblätter in geprüfte, strukturierte Datensätze.",
+          "Sie kombinieren PDF-Parsing, Tabellenerkennung, OCR und Vision-Language-Modelle und prüfen die extrahierten Datensätze, bevor sie als JSON oder in einer Datenbank gespeichert werden."
+        ]
       },
       "ario-barber": {
         "t": "Ario Barber",
@@ -58,30 +74,37 @@
         "long": [
           "Kundinnen und Kunden buchen online auf Deutsch oder Englisch und erhalten E-Mail-Bestätigungen sowie Erinnerungen. Stornieren und Umbuchen geht selbstständig, ohne den Laden anzurufen.",
           "Der Barbier verwaltet Termine, Kunden, Leistungen und Öffnungszeiten in einem vollständigen Admin-Bereich.",
-          "Umgesetzt mit Next.js, TypeScript und PostgreSQL."
+          "Umgesetzt mit Next.js, TypeScript und PostgreSQL und auf einem Linux-Server betrieben."
         ]
       },
-      "portfolio": {
-        "t": "Dieses Portfolio",
-        "d": "Ein zweisprachiges, schnelles und barrierearmes Portfolio mit Next.js und Tailwind."
-      },
-      "materials-data": {
-        "t": "Werkstoffdaten: Import & Suche (Demo)",
-        "d": "Importiert öffentliche bzw. Beispiel-Materialdaten aus Dateien, bereinigt sie, speichert sie in einer Datenbank und macht sie im Browser durchsuchbar."
-      },
-      "pdf-extractor": {
-        "t": "PDF-Tabellen in die Datenbank (Demo)",
-        "d": "PDF-Datenblatt hochladen, auch gescannt. Das Tool erkennt Tabellen per OCR und Rastererkennung, wandelt sie in saubere Datensätze um und speichert sie in einer durchsuchbaren Datenbank."
+      "nilughorbani": {
+        "t": "Nilu Ghorbani – Portfolio einer Künstlerin",
+        "d": "Portfolio-Website für Nilu Ghorbani, Künstlerin in Düsseldorf mit Hintergrund in Architektur. Sie zeigt ihre Malerei, Mixed-Media-Arbeiten und Atelierprojekte, auf Englisch und Deutsch. Von mir umgesetzt."
       }
     },
     "visit": "Website ansehen",
     "shotAlt": "Screenshot der Startseite",
-    "prototype": "Prototyp"
+    "prototype": "Prototyp",
+    "done": "Umgesetzt"
   },
   "about": {
     "title": "Über mich",
-    "text": "Ich bin Application Consultant und Python-Entwickler in Düsseldorf mit ingenieurwissenschaftlichem Hintergrund (M.Sc. Computational Mechanics). Seit 2017 begleite ich bei der Matplus GmbH Kundenprojekte vom Anforderungsworkshop bis zu ausgelieferten Plugins, Webanwendungen, Datenmigrationen und Datenmodellen. Meine Schwerpunkte sind Beratung und Projektleitung, die Extraktion von Daten aus PDFs, Scans, Excel-Dateien und APIs, Datenbereinigung und -migration sowie die Datenmodellierung für Werkstoff- und Ingenieurdaten. Auf einer Fachkonferenz habe ich über Datenbanken für Kupferwerkstoffe vorgetragen. Daneben entwickle ich als freiberuflicher Webentwickler Websites und Buchungssysteme, unter anderem für Ario Barber (ariobarber.de) und Nilu Ghorbani (nilughorbani.com).",
-    "skills": "Kenntnisse"
+    "text": "Ich bin Application Consultant und Data Engineer in Düsseldorf mit ingenieurwissenschaftlichem Hintergrund (M.Sc. Computational Mechanics). Seit 2017 begleite ich bei der Matplus GmbH Kundenprojekte vom Anforderungsworkshop über die Spezifikation, Koordination und das Review bis zur Auslieferung von Plugins, Webanwendungen, Datenmigrationen und Datenmodellen. Meine Arbeit umfasst Beratung und Projektkoordination, die Extraktion von Daten aus PDFs, Scans, Excel-Dateien und APIs, Datenbereinigung und -migration sowie Datenmodellierung. Dazu gehören KI-gestützte Umsetzung mit Coding-Agenten, Multi-Agenten-Workflows und Pipelines zur Digitalisierung technischer PDFs mit OCR und Vision-Language-Modellen. Daneben entwickle ich als freiberuflicher Webentwickler Websites und Buchungssysteme, unter anderem für Ario Barber (ariobarber.de) und Nilu Ghorbani (nilughorbani.com).",
+    "skills": "Kenntnisse",
+    "skillItems": [
+      "Anforderungsworkshops & Projektkoordination",
+      "Python (Daten & Automatisierung)",
+      "KI-Agenten & Cursor (RSI)",
+      "PDF, PaddleOCR & vLLM",
+      "REST-APIs & Integrationen",
+      "SQL, PostgreSQL, MongoDB",
+      "Datenmodellierung & ETL (KNIME)",
+      "React, TypeScript & Next.js",
+      "Django",
+      "HTML, CSS & JavaScript",
+      "Git/GitLab",
+      "Docker & Linux"
+    ]
   },
   "contact": {
     "title": "Lassen Sie uns zusammenarbeiten",
@@ -99,7 +122,7 @@
     "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
     "consentReq": "Bitte bestätigen Sie den Datenschutzhinweis.",
     "mailto": "Oder direkt per E-Mail",
-    "linksTitle": "Profile"
+    "linksTitle": "Kontakt"
   },
   "footer": {
     "rights": "Alle Rechte vorbehalten."
