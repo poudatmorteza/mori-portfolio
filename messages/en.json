@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Morteza Poudat – Application Consultant | Python & Web Development",
-    "description": "Application consultant and Python & web developer in Düsseldorf, Germany: customer software projects, data integration and migration, websites and automation.",
+    "title": "Morteza Poudat – Application Consultant & Data Engineer",
+    "description": "Application consultant and data engineer in Düsseldorf, Germany: customer software projects, PDF and OCR data extraction, AI-assisted automation, websites and data modelling.",
     "impressum": "Legal notice",
     "datenschutz": "Privacy policy"
   },
@@ -18,8 +18,8 @@
     "cv": "Download CV (PDF)"
   },
   "hero": {
-    "h1": "Morteza Poudat: Application Consultant & Python Developer",
-    "sub": "Python & web development and data integration. I take software projects from the first requirements workshop to delivered web applications, data migrations and automations – for engineering companies and small businesses.",
+    "h1": "Morteza Poudat: Application Consultant & Data Engineer",
+    "sub": "Consulting, data engineering and web development. I take software projects from the first requirements workshop to delivered web applications, data migrations and automations – including AI-assisted workflows and the digitisation of technical PDFs – for engineering companies and small businesses.",
     "cta": "Start a project",
     "work": "See my work"
   },
@@ -27,16 +27,20 @@
     "title": "Services",
     "items": [
       {
-        "t": "Websites for small businesses",
-        "d": "Modern, mobile-friendly websites that load fast, are easy to find on Google and come in German and English."
+        "t": "Websites & web applications",
+        "d": "Modern, mobile-friendly websites and web apps in German and English, with APIs and database backends."
       },
       {
-        "t": "Data extraction & import",
-        "d": "I get data out of PDFs (including scanned files with OCR and table detection), spreadsheets and websites, clean it and load it into structured databases. I also design data models that fit your data."
+        "t": "PDF, OCR & VLM data extraction",
+        "d": "I digitise technical PDFs and scans with OCR and vision-language models, validate the results and load them into structured JSON or databases. I also design the data models that fit."
       },
       {
-        "t": "Custom tools, plugins & automation",
-        "d": "Plugins and extensions for business data software, internal tools (e.g. time tracking with Clockify integration), Python APIs and automations, with advice from requirements to rollout."
+        "t": "AI agents & workflow automation",
+        "d": "I set up multi-agent workflows, tool-calling and API or webhook automations, and I support delivery from requirements through to rollout."
+      },
+      {
+        "t": "Data modelling, migration & consulting",
+        "d": "I design data models, migrate and clean datasets, and support customer projects with requirements workshops, specifications and coordination."
       }
     ]
   },
@@ -48,9 +52,21 @@
     "details": "Details",
     "back": "Back to projects",
     "items": {
-      "nilughorbani": {
-        "t": "Nilu Ghorbani – artist portfolio",
-        "d": "Portfolio website for Nilu Ghorbani, an artist based in Düsseldorf with a background in architecture. It presents her paintings, mixed-media works and studio projects, in English and German. Built by me."
+      "agent-hub": {
+        "t": "Agent Hub & Multi-Agent Workflows",
+        "d": "A local agent hub for token optimisation, RSI methodology, tool-calling workflows and structured multi-agent orchestration.",
+        "long": [
+          "The hub coordinates AI coding agents with shared rules, a knowledge hub and automated quality gates.",
+          "It focuses on token optimisation, recursive self-improvement (RSI) workflows and structured multi-agent orchestration with tool calling."
+        ]
+      },
+      "pdf-digitisation": {
+        "t": "PDF, OCR & VLM Digitisation Pipelines",
+        "d": "Automated extraction from complex and scanned technical PDFs using PyMuPDF, OpenCV, PaddleOCR, Tesseract and vLLM into validated structured JSON and databases.",
+        "long": [
+          "The pipelines convert technical PDFs, tables and datasheets into validated structured datasets.",
+          "They combine PDF parsing, table detection, OCR and vision-language models, then check the extracted records before they are stored as JSON or in a database."
+        ]
       },
       "ario-barber": {
         "t": "Ario Barber",
@@ -58,30 +74,37 @@
         "long": [
           "Customers book online in German or English, then get email confirmations and reminders. They can cancel or reschedule on their own without calling the shop.",
           "The barber manages bookings, customers, services and opening hours in a full admin area.",
-          "Built with Next.js, TypeScript and PostgreSQL."
+          "Built with Next.js, TypeScript and PostgreSQL, and deployed on a Linux server."
         ]
       },
-      "portfolio": {
-        "t": "This portfolio site",
-        "d": "A bilingual, fast and accessible portfolio built with Next.js and Tailwind."
-      },
-      "materials-data": {
-        "t": "Materials-data import & search demo",
-        "d": "Imports public/sample material data from files, cleans it, stores it in a database and lets you search and filter it in the browser."
-      },
-      "pdf-extractor": {
-        "t": "PDF table-to-database extractor demo",
-        "d": "Upload a PDF datasheet, even a scanned one. The tool finds the tables with OCR and grid detection, turns them into clean rows and saves them in a database you can search."
+      "nilughorbani": {
+        "t": "Nilu Ghorbani – artist portfolio",
+        "d": "Portfolio website for Nilu Ghorbani, an artist based in Düsseldorf with a background in architecture. It presents her paintings, mixed-media works and studio projects, in English and German. Built by me."
       }
     },
     "visit": "Visit site",
     "shotAlt": "Screenshot of the homepage",
-    "prototype": "Prototype"
+    "prototype": "Prototype",
+    "done": "Completed"
   },
   "about": {
     "title": "About",
-    "text": "I'm an application consultant and Python developer based in Düsseldorf, with an engineering background (M.Sc. Computational Mechanics). At Matplus GmbH since 2017, I take customer projects from requirements workshops to delivered plugins, web applications, data migrations and data models. My work covers consulting and project management, data extraction from PDFs, scans, spreadsheets and APIs, data cleaning and migration, and data modelling for materials and engineering data. I have also spoken at an industry conference on copper materials databases. Alongside this, I build websites and booking systems as a freelance web developer, for clients including Ario Barber (ariobarber.de) and Nilu Ghorbani (nilughorbani.com).",
-    "skills": "Skills"
+    "text": "I'm an application consultant and data engineer based in Düsseldorf, with an engineering background (M.Sc. Computational Mechanics). At Matplus GmbH since 2017, I take customer projects from requirements workshops through specification, coordination, review and delivery of plugins, web applications, data migrations and data models. My work covers consulting and project coordination, data extraction from PDFs, scans, spreadsheets and APIs, data cleaning and migration, and data modelling. I also work with AI-assisted delivery using coding agents, multi-agent workflows, and pipelines that digitise technical PDFs with OCR and vision-language models. Alongside this, I build websites and booking systems as a freelance web developer, including Ario Barber (ariobarber.de) and Nilu Ghorbani (nilughorbani.com).",
+    "skills": "Skills",
+    "skillItems": [
+      "Requirements workshops & project coordination",
+      "Python (Data & Automation)",
+      "AI Agents & Cursor (RSI)",
+      "PDF, PaddleOCR & vLLM",
+      "REST APIs & Integrations",
+      "SQL, PostgreSQL, MongoDB",
+      "Data Modelling & ETL (KNIME)",
+      "React, TypeScript & Next.js",
+      "Django",
+      "HTML, CSS & JavaScript",
+      "Git/GitLab",
+      "Docker & Linux"
+    ]
   },
   "contact": {
     "title": "Let's work together",
