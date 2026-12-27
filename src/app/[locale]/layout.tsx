@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import "../globals.css";
 import { Inter } from "next/font/google";
 import { notFound } from "next/navigation";
@@ -5,6 +6,9 @@ import { getMessages, isLocale, locales } from "@/lib/i18n";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+export const metadata: Metadata = {
+  verification: { google: "n0f-RNTP2xa35k-e6OIh0Mf3-ajhjy4T5H_DnWDWxnA" },
+};
 export const dynamicParams = false;
 export function generateStaticParams() { return locales.map((locale) => ({ locale })); }
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
