@@ -1,9 +1,30 @@
 {
   "meta": {
-    "title": "Morteza Poudat – Application Consultant & Data Engineer",
-    "description": "Application consultant and data engineer in Düsseldorf, Germany: customer software projects, PDF and OCR data extraction, AI-assisted automation, websites and data modelling.",
+    "title": "Morteza Poudat – Python Developer & Data Engineer in Düsseldorf",
+    "description": "Morteza Poudat, Python developer and data engineer in Düsseldorf: PDF/OCR and VLM digitisation, data pipelines, process automation and web development.",
+    "keywords": [
+      "Morteza Poudat",
+      "Python Developer",
+      "Data Engineer",
+      "PDF OCR VLM Digitisation",
+      "Data Pipelines",
+      "Process Automation",
+      "Web Development",
+      "Düsseldorf"
+    ],
+    "knowsAbout": [
+      "Python",
+      "Data engineering",
+      "PDF, OCR and VLM digitisation",
+      "Data pipelines",
+      "Process automation",
+      "Web development",
+      "Data modelling"
+    ],
     "impressum": "Legal notice",
-    "datenschutz": "Privacy policy"
+    "impressumDescription": "Legal notice (Impressum) for Morteza Poudat, Python developer and data engineer in Düsseldorf, Germany.",
+    "datenschutz": "Privacy policy",
+    "datenschutzDescription": "Privacy policy for the portfolio website of Morteza Poudat in Düsseldorf, Germany."
   },
   "nav": {
     "skip": "Skip to content",
@@ -18,8 +39,8 @@
     "cv": "Download CV (PDF)"
   },
   "hero": {
-    "h1": "Morteza Poudat: Application Consultant & Data Engineer",
-    "sub": "Consulting, data engineering and web development. I take software projects from the first requirements workshop to delivered web applications, data migrations and automations – including AI-assisted workflows and the digitisation of technical PDFs – for engineering companies and small businesses.",
+    "h1": "Morteza Poudat: Python Developer & Data Engineer in Düsseldorf",
+    "sub": "Python development, data engineering and web development. I build data pipelines, PDF/OCR and VLM digitisation, process automation and bilingual websites – from the first requirements workshop to delivered web applications, data migrations and automations for engineering companies and small businesses.",
     "cta": "Start a project",
     "work": "See my work"
   },
@@ -27,20 +48,20 @@
     "title": "Services",
     "items": [
       {
-        "t": "Websites & web applications",
+        "t": "Web development: websites & web applications",
         "d": "Modern, mobile-friendly websites and web apps in German and English, with APIs and database backends."
       },
       {
-        "t": "PDF, OCR & VLM data extraction",
+        "t": "PDF, OCR & VLM digitisation",
         "d": "I digitise technical PDFs and scans with OCR and vision-language models, validate the results and load them into structured JSON or databases. I also design the data models that fit."
       },
       {
-        "t": "AI agents & workflow automation",
+        "t": "Process automation & AI workflows",
         "d": "I set up multi-agent workflows, tool-calling and API or webhook automations, and I support delivery from requirements through to rollout."
       },
       {
-        "t": "Data modelling, migration & consulting",
-        "d": "I design data models, migrate and clean datasets, and support customer projects with requirements workshops, specifications and coordination."
+        "t": "Data pipelines, modelling & consulting",
+        "d": "I design data models and data pipelines, migrate and clean datasets, and support customer projects with requirements workshops, specifications and coordination."
       }
     ]
   },
@@ -89,7 +110,7 @@
   },
   "about": {
     "title": "About",
-    "text": "I'm an application consultant and data engineer based in Düsseldorf, with an engineering background (M.Sc. Computational Mechanics). At Matplus GmbH since 2017, I take customer projects from requirements workshops through specification, coordination, review and delivery of plugins, web applications, data migrations and data models. My work covers consulting and project coordination, data extraction from PDFs, scans, spreadsheets and APIs, data cleaning and migration, and data modelling. I also work with AI-assisted delivery using coding agents, multi-agent workflows, and pipelines that digitise technical PDFs with OCR and vision-language models. Alongside this, I build websites and booking systems as a freelance web developer, including Ario Barber (ariobarber.de) and Nilu Ghorbani (nilughorbani.com).",
+    "text": "I'm a Python developer, application consultant and data engineer based in Düsseldorf, with an engineering background (M.Sc. Computational Mechanics). At Matplus GmbH since 2017, I take customer projects from requirements workshops through specification, coordination, review and delivery of plugins, web applications, data migrations and data models. My work covers consulting and project coordination, data extraction from PDFs, scans, spreadsheets and APIs, data cleaning and migration, data pipelines and data modelling. I also work with AI-assisted delivery using coding agents, multi-agent workflows, process automation, and pipelines that digitise technical PDFs with OCR and vision-language models. Alongside this, I build websites and booking systems as a freelance web developer, including Ario Barber (ariobarber.de) and Nilu Ghorbani (nilughorbani.com).",
     "skills": "Skills",
     "skillItems": [
       "Requirements workshops & project coordination",

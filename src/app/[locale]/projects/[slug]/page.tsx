@@ -1,7 +1,9 @@
 import { getMessages, locales, type Locale } from "@/lib/i18n";
 import { pageMeta } from "@/lib/meta";
+import { siteGraph } from "@/lib/jsonld";
 import { projects, projectSlugAliases, resolveProjectSlug } from "@/lib/projects";
 import { p } from "@/lib/path";
+import JsonLd from "@/components/JsonLd";
 import ProjectArt from "@/components/ProjectArt";
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
 export const dynamicParams = false;
@@ -13,7 +15,8 @@ const item = (l: Locale, s: string) => getMessages(l).projects.items[s as keyof 
 export async function generateMetadata({ params }: Props) {
   const { locale, slug } = await params;
   const canonical = resolveProjectSlug(slug);
-  return pageMeta(locale, `/projects/${canonical}/`, item(locale, canonical).t);
+  const t = item(locale, canonical);
+  return pageMeta(locale, `/projects/${canonical}/`, { title: t.t, description: t.d, index: slug === canonical });
 }
 export default async function Project({ params }: Props) {
   const { locale, slug } = await params;
@@ -24,7 +27,8 @@ export default async function Project({ params }: Props) {
       <article className="mx-auto max-w-3xl px-5 py-16">
         <meta httpEquiv="refresh" content={`0;url=${href}`} />
         <script dangerouslySetInnerHTML={{ __html: `location.replace(${JSON.stringify(href)})` }} />
-        <p className="text-slate-700">
+        <h1 className="text-2xl font-bold">{item(locale, canonical).t}</h1>
+        <p className="mt-4 text-slate-700">
           <a href={href} className="font-semibold text-accent hover:underline">→ {item(locale, canonical).t}</a>
         </p>
       </article>
@@ -33,6 +37,7 @@ export default async function Project({ params }: Props) {
   const m = getMessages(locale); const pr = projects.find((x) => x.slug === canonical)!; const t = item(locale, canonical);
   return (
     <article className="mx-auto max-w-3xl px-5 py-16">
+      <JsonLd data={siteGraph(locale, `/projects/${canonical}/`, t.t, t.d)} />
       <a href={p(`/${locale}/#projects`)} className="text-sm font-semibold text-accent hover:underline">← {m.projects.back}</a>
       <h1 className="mt-6 text-3xl font-bold">{t.t}</h1>
       <span className={`mt-3 inline-block rounded-full px-2.5 py-0.5 text-xs font-semibold ${pr.status === "live" ? "bg-teal-100 text-teal-900" : pr.status === "prototype" ? "bg-sky-100 text-sky-900" : pr.status === "done" ? "bg-slate-100 text-slate-800" : "bg-amber-100 text-amber-900"}`}>{pr.status === "live" ? m.projects.live : pr.status === "prototype" ? m.projects.prototype : pr.status === "done" ? m.projects.done : m.projects.soon}</span>
