@@ -1,9 +1,11 @@
 import { getMessages, type Locale } from "@/lib/i18n";
 import { pageMeta } from "@/lib/meta";
+import { siteGraph } from "@/lib/jsonld";
 import { projects } from "@/lib/projects";
-import { siteConfig, siteUrl, isTodo } from "@/site.config";
+import { siteConfig, isTodo, linkLabels } from "@/site.config";
 import { p, cvHref } from "@/lib/path";
 import ContactForm from "@/components/ContactForm";
+import JsonLd from "@/components/JsonLd";
 import ProjectArt from "@/components/ProjectArt";
 type Props = { params: Promise<{ locale: Locale }> };
 export async function generateMetadata({ params }: Props) { const { locale } = await params; return pageMeta(locale, "/"); }
@@ -15,11 +17,9 @@ const statusClass = (status: "soon" | "live" | "prototype" | "done") =>
 export default async function Home({ params }: Props) {
   const { locale } = await params;
   const m = getMessages(locale);
-  const sameAs = Object.values(siteConfig.links).filter((u) => !isTodo(u));
-  const jsonLd = { "@context": "https://schema.org", "@type": "Person", name: siteConfig.name, jobTitle: siteConfig.jobTitle[locale], url: `${siteUrl}/${locale}/`, sameAs, knowsLanguage: ["de", "en"], address: { "@type": "PostalAddress", addressCountry: "DE" } };
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <JsonLd data={siteGraph(locale, "/", m.meta.title, m.meta.description)} />
       <section className="relative overflow-hidden bg-gradient-to-b from-teal-50 to-white">
         <div className="mx-auto max-w-5xl px-5 py-20 md:py-28">
           <h1 className="max-w-3xl text-4xl font-bold tracking-tight text-slate-900 md:text-6xl">{m.hero.h1}</h1>
@@ -71,7 +71,7 @@ export default async function Home({ params }: Props) {
             <h3 className="mt-8 font-semibold">{m.contact.linksTitle}</h3>
             <ul className="mt-3 space-y-2 text-slate-200">
               {!isTodo(siteConfig.email) && <li><a className="underline" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></li>}
-              {Object.entries(siteConfig.links).filter(([, u]) => !isTodo(u)).map(([k, u]) => <li key={k}><a className="underline capitalize" href={u} rel="me noopener">{k}</a></li>)}
+              {(Object.entries(siteConfig.links) as [keyof typeof siteConfig.links, string][]).filter(([, u]) => !isTodo(u)).map(([k, u]) => <li key={k}><a className="underline" href={u} rel="me noopener">{linkLabels[k]}</a></li>)}
             </ul>
             <a href={cvHref(locale)} download className="mt-8 inline-block rounded-lg bg-accent px-5 py-2.5 font-semibold text-white shadow hover:bg-accent-dark">{m.nav.cv}</a></div>
           <ContactForm locale={locale} m={m.contact} />

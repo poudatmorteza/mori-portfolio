@@ -7,7 +7,7 @@ export const siteConfig = {
   formEndpoint: "TODO_FORM_ENDPOINT", // Formspree/Web3Forms URL
   photo: "TODO_PHOTO", // optional, path in /public
   links: {
-    linkedin: "TODO_LINKEDIN_URL",
+    linkedin: "https://www.linkedin.com/in/morteza-poudat-2313a399",
     malt: "TODO_MALT_URL",
     upwork: "TODO_UPWORK_URL",
   },
@@ -15,3 +15,9 @@ export const siteConfig = {
 } as const;
 export const isTodo = (v: string) => v.startsWith("TODO_");
 export const siteUrl = isTodo(siteConfig.domain) ? "https://example.com" : siteConfig.domain;
+export const sameAs = Object.values(siteConfig.links).filter((u) => !isTodo(u));
+export const linkLabels: Record<keyof typeof siteConfig.links, string> = {
+  linkedin: "LinkedIn",
+  malt: "Malt",
+  upwork: "Upwork",
+};

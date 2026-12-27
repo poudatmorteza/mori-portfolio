@@ -25,6 +25,7 @@ jobs:
       - run: pnpm build
         env:
           NEXT_PUBLIC_BASE_PATH: /mori-portfolio
+      - run: pnpm check:seo
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

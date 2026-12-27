@@ -9,6 +9,7 @@
     "lint": "eslint",
     "check:todo": "node scripts/check-todo.mjs",
     "check:words": "node scripts/check-words.mjs",
+    "check:seo": "node scripts/check-seo.mjs",
     "serve": "npx -y serve out -l 4321"
   },
   "dependencies": {

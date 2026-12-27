@@ -1,9 +1,30 @@
 {
   "meta": {
-    "title": "Morteza Poudat – Application Consultant & Data Engineer",
-    "description": "Application Consultant und Data Engineer in Düsseldorf: Softwareprojekte für Kunden, PDF- und OCR-Datenextraktion, KI-gestützte Automatisierung, Websites und Datenmodellierung.",
+    "title": "Morteza Poudat – Python-Entwickler & Data Engineer in Düsseldorf",
+    "description": "Morteza Poudat, Python-Entwickler und Data Engineer in Düsseldorf: PDF/OCR- und VLM-Digitalisierung, Datenpipelines, Prozessautomatisierung und Webentwicklung.",
+    "keywords": [
+      "Morteza Poudat",
+      "Python-Entwickler",
+      "Data Engineer",
+      "PDF OCR VLM Digitalisierung",
+      "Datenpipelines",
+      "Prozessautomatisierung",
+      "Webentwicklung",
+      "Düsseldorf"
+    ],
+    "knowsAbout": [
+      "Python",
+      "Data Engineering",
+      "PDF-, OCR- und VLM-Digitalisierung",
+      "Datenpipelines",
+      "Prozessautomatisierung",
+      "Webentwicklung",
+      "Datenmodellierung"
+    ],
     "impressum": "Impressum",
-    "datenschutz": "Datenschutz"
+    "impressumDescription": "Impressum von Morteza Poudat, Python-Entwickler und Data Engineer in Düsseldorf.",
+    "datenschutz": "Datenschutz",
+    "datenschutzDescription": "Datenschutzerklärung der Portfolio-Website von Morteza Poudat in Düsseldorf."
   },
   "nav": {
     "skip": "Zum Inhalt springen",
@@ -18,8 +39,8 @@
     "cv": "Lebenslauf herunterladen (PDF, Englisch)"
   },
   "hero": {
-    "h1": "Morteza Poudat: Application Consultant & Data Engineer",
-    "sub": "Beratung, Data Engineering und Webentwicklung. Ich begleite Softwareprojekte vom ersten Anforderungsworkshop bis zur ausgelieferten Webanwendung, Datenmigration oder Automatisierung – einschließlich KI-gestützter Workflows und der Digitalisierung technischer PDFs – für Ingenieurunternehmen und kleine Betriebe.",
+    "h1": "Morteza Poudat: Python-Entwickler & Data Engineer in Düsseldorf",
+    "sub": "Python-Entwicklung, Data Engineering und Webentwicklung. Ich baue Datenpipelines, PDF/OCR- und VLM-Digitalisierung, Prozessautomatisierung und zweisprachige Websites – vom ersten Anforderungsworkshop bis zur ausgelieferten Webanwendung, Datenmigration oder Automatisierung für Ingenieurunternehmen und kleine Betriebe.",
     "cta": "Projekt anfragen",
     "work": "Meine Arbeiten"
   },
@@ -27,20 +48,20 @@
     "title": "Leistungen",
     "items": [
       {
-        "t": "Websites & Webanwendungen",
+        "t": "Webentwicklung: Websites & Webanwendungen",
         "d": "Moderne, mobilfreundliche Websites und Webanwendungen auf Deutsch und Englisch, mit APIs und Datenbankanbindung."
       },
       {
-        "t": "PDF-, OCR- und VLM-Datenextraktion",
+        "t": "PDF-, OCR- und VLM-Digitalisierung",
         "d": "Ich digitalisiere technische PDFs und Scans mit OCR und Vision-Language-Modellen, prüfe die Ergebnisse und überführe sie in strukturiertes JSON oder Datenbanken. Dazu entwerfe ich passende Datenmodelle."
       },
       {
-        "t": "KI-Agenten & Workflow-Automatisierung",
+        "t": "Prozessautomatisierung & KI-Workflows",
         "d": "Ich richte Multi-Agenten-Workflows, Tool-Calling sowie API- und Webhook-Automatisierungen ein und begleite die Umsetzung von der Anforderung bis zur Einführung."
       },
       {
-        "t": "Datenmodellierung, Migration & Beratung",
-        "d": "Ich entwerfe Datenmodelle, migriere und bereinige Datensätze und unterstütze Kundenprojekte mit Anforderungsworkshops, Spezifikationen und Koordination."
+        "t": "Datenpipelines, Modellierung & Beratung",
+        "d": "Ich entwerfe Datenmodelle und Datenpipelines, migriere und bereinige Datensätze und unterstütze Kundenprojekte mit Anforderungsworkshops, Spezifikationen und Koordination."
       }
     ]
   },
@@ -89,7 +110,7 @@
   },
   "about": {
     "title": "Über mich",
-    "text": "Ich bin Application Consultant und Data Engineer in Düsseldorf mit ingenieurwissenschaftlichem Hintergrund (M.Sc. Computational Mechanics). Seit 2017 begleite ich bei der Matplus GmbH Kundenprojekte vom Anforderungsworkshop über die Spezifikation, Koordination und das Review bis zur Auslieferung von Plugins, Webanwendungen, Datenmigrationen und Datenmodellen. Meine Arbeit umfasst Beratung und Projektkoordination, die Extraktion von Daten aus PDFs, Scans, Excel-Dateien und APIs, Datenbereinigung und -migration sowie Datenmodellierung. Dazu gehören KI-gestützte Umsetzung mit Coding-Agenten, Multi-Agenten-Workflows und Pipelines zur Digitalisierung technischer PDFs mit OCR und Vision-Language-Modellen. Daneben entwickle ich als freiberuflicher Webentwickler Websites und Buchungssysteme, unter anderem für Ario Barber (ariobarber.de) und Nilu Ghorbani (nilughorbani.com).",
+    "text": "Ich bin Python-Entwickler, Application Consultant und Data Engineer in Düsseldorf mit ingenieurwissenschaftlichem Hintergrund (M.Sc. Computational Mechanics). Seit 2017 begleite ich bei der Matplus GmbH Kundenprojekte vom Anforderungsworkshop über die Spezifikation, Koordination und das Review bis zur Auslieferung von Plugins, Webanwendungen, Datenmigrationen und Datenmodellen. Meine Arbeit umfasst Beratung und Projektkoordination, die Extraktion von Daten aus PDFs, Scans, Excel-Dateien und APIs, Datenbereinigung und -migration, Datenpipelines sowie Datenmodellierung. Dazu gehören KI-gestützte Umsetzung mit Coding-Agenten, Multi-Agenten-Workflows, Prozessautomatisierung und Pipelines zur Digitalisierung technischer PDFs mit OCR und Vision-Language-Modellen. Daneben entwickle ich als freiberuflicher Webentwickler Websites und Buchungssysteme, unter anderem für Ario Barber (ariobarber.de) und Nilu Ghorbani (nilughorbani.com).",
     "skills": "Kenntnisse",
     "skillItems": [
       "Anforderungsworkshops & Projektkoordination",
